@@ -15,11 +15,15 @@ Estudio Fuentes Alternas de Energía en el CBTis 52. Modelo productos, personaje
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Producto/Perfumes"><img src="imagenes/perfumes.jpg" width="400" alt="Perfumes"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Producto/Perfumes">Perfumes</a></b><br>Nueve frascos con su caja, para catálogo y redes.</td>
+<td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Robot-Jardinero"><img src="imagenes/robot.jpg" width="400" alt="Robot jardinero"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Robot-Jardinero">Robot jardinero</a></b><br>Corto animado de 29 segundos que explica por qué se marchita una planta.</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Personajes/Monito-Sierax"><img src="imagenes/monito.jpg" width="400" alt="Monito Sierax"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Personajes/Monito-Sierax">Monito Sierax</a></b><br>Personaje con ropa, gestos y más de 700 mil hebras de pelo.</td>
+<td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Arquitectura/Casa-Moderna"><img src="imagenes/casa.jpg" width="400" alt="Casa moderna"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Arquitectura/Casa-Moderna">Casa moderna</a></b><br>Interiores, terraza, distribución y time-lapse.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Vintage-Radio"><img src="imagenes/vintage-radio.jpg" width="400" alt="Vintage Radio"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Vintage-Radio">Vintage Radio</a></b><br>Comercial animado de 25 segundos. En proceso.</td>
-<td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Arquitectura/Casa-Moderna"><img src="imagenes/casa.jpg" width="400" alt="Casa moderna"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Arquitectura/Casa-Moderna">Casa moderna</a></b><br>Interiores, terraza, distribución y time-lapse.</td>
+<td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Sol-Rojo"><img src="imagenes/sol-rojo.jpg" width="400" alt="Sol Rojo"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Sol-Rojo">Sol Rojo</a></b><br>Serie anime en 3D. En desarrollo.</td>
 </tr>
 </table>
 
