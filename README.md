@@ -1,14 +1,10 @@
+<a href="https://ortizsirandacristopher-source.github.io/"><img src="imagenes/banner.jpg" width="100%" alt="Cristopher Alexander Ortiz Siranda: arte 3D, realidad virtual e ingeniería"></a>
+
 <div align="center">
 
-# Cristopher Alexander Ortiz Siranda
-
-**Creo experiencias 3D y de realidad virtual**
-
-[Arte 3D](#arte-3d) · [Realidad virtual](#realidad-virtual) · [Ingeniería](#ingeniería) · [Contacto](#contacto)
+**[Ver mi página web](https://ortizsirandacristopher-source.github.io/)** · [Arte 3D](#arte-3d) · [Realidad virtual](#realidad-virtual) · [Ingeniería](#ingeniería) · [Contacto](#contacto)
 
 </div>
-
-[![Frasco sobre tela, personaje con perfume, escena navideña y frasco junto al mar](https://github.com/ortizsirandacristopher-source/Arte-3D/raw/main/portada.jpg)](https://github.com/ortizsirandacristopher-source/Arte-3D)
 
 Estudio Fuentes Alternas de Energía en el CBTis 52. Modelo productos, personajes y espacios en 3D, y desarrollo realidad virtual que funciona con un celular y las manos.
 
@@ -64,4 +60,5 @@ Estudio Fuentes Alternas de Energía en el CBTis 52. Modelo productos, personaje
 
 ## Contacto
 
+🌐 [ortizsirandacristopher-source.github.io](https://ortizsirandacristopher-source.github.io/)<br>
 📫 [ortizsirandacristophercontacto@gmail.com](mailto:ortizsirandacristophercontacto@gmail.com)
