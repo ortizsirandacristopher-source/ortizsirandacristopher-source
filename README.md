@@ -37,3 +37,7 @@ Dinámica de fluidos y transferencia de calor. En preparación.
 - **Programación:** Python, C#
 - **Simulación:** CFD, análisis térmico y de fluidos
 - **Entorno:** Linux, Git
+
+## 📫 Contacto
+
+[ortizsirandacristophercontacto@gmail.com](mailto:ortizsirandacristophercontacto@gmail.com)
