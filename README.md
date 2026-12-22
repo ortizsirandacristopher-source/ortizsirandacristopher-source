@@ -1,43 +1,67 @@
-# ¡Hola! Soy Cristopher 👋
+<div align="center">
 
-Desarrollo 3D, realidad virtual, simulación térmica (CFD) e ingeniería.
+# Cristopher Alexander Ortiz Siranda
+
+**Creo experiencias 3D y de realidad virtual**
+
+[Arte 3D](#arte-3d) · [Realidad virtual](#realidad-virtual) · [Ingeniería](#ingeniería) · [Contacto](#contacto)
+
+</div>
 
 [![Frasco sobre tela, personaje con perfume, escena navideña y frasco junto al mar](https://github.com/ortizsirandacristopher-source/Arte-3D/raw/main/portada.jpg)](https://github.com/ortizsirandacristopher-source/Arte-3D)
 
-## 🚀 Portafolio por áreas
+Estudio Fuentes Alternas de Energía en el CBTis 52. Modelo productos, personajes y espacios en 3D, y desarrollo realidad virtual que funciona con un celular y las manos.
 
-### 🎨 [Arte 3D](https://github.com/ortizsirandacristopher-source/Arte-3D)
-Producto, personajes, animación y arquitectura en Blender, SketchUp y D5 Render.
-- 🧴 [Nueve perfumes](https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Producto/Perfumes) para catálogo y redes
-- 🐵 [Monito Sierax](https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Personajes/Monito-Sierax), un personaje con más de 700 mil hebras de pelo
-- 🎬 [Vintage Radio](https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Vintage-Radio), un comercial animado en proceso
-- 🏠 [Casa moderna](https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Arquitectura/Casa-Moderna), interiores, terraza y planos
+🏆 **Primer lugar** en el XXIX Concurso Nacional de Prototipos y Proyectos de Emprendimiento, fase local, con [NexusLab](https://github.com/ortizsirandacristopher-source/NexusLab-Presentacion), un proyecto en equipo.
 
-### 🎮 [Videojuegos y VR](https://github.com/ortizsirandacristopher-source/Videojuegos-VR)
-Experiencias interactivas con Unity y C#.
-- 🧪 [NexusLab](https://github.com/ortizsirandacristopher-source/NexusLab-Presentacion), laboratorio de realidad virtual para bachillerato, hecho en equipo. 🏆 Primer lugar en el XXIX Concurso Nacional de Prototipos, fase local
-- 🖐️ [NexoXR](https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion), mi SDK de Unity para usar las manos en realidad virtual
-- 🌅 [Solsticio VR](https://github.com/ortizsirandacristopher-source/solsticio-vr), relajación e historia en realidad virtual para celular
+## Arte 3D
 
-### 📐 [Ingeniería](https://github.com/ortizsirandacristopher-source/Ingenieria)
-Proyectos con memoria técnica, planos y maqueta.
-- ☀️ [Plaza del Sol](https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Plaza-del-Sol), maqueta con iluminación solar
-- 🌡️ [Calentador solar](https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Calentador-Solar), prototipo a escala 1:2
-- 🌉 [Puente vehicular](https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Puente-FAE) con armadura Warren
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Producto/Perfumes"><img src="imagenes/perfumes.jpg" width="400" alt="Perfumes"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Producto/Perfumes">Perfumes</a></b><br>Nueve frascos con su caja, para catálogo y redes.</td>
+<td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Personajes/Monito-Sierax"><img src="imagenes/monito.jpg" width="400" alt="Monito Sierax"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Personajes/Monito-Sierax">Monito Sierax</a></b><br>Personaje con ropa, gestos y más de 700 mil hebras de pelo.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Vintage-Radio"><img src="imagenes/vintage-radio.jpg" width="400" alt="Vintage Radio"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Animacion/Vintage-Radio">Vintage Radio</a></b><br>Comercial animado de 25 segundos. En proceso.</td>
+<td width="50%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Arquitectura/Casa-Moderna"><img src="imagenes/casa.jpg" width="400" alt="Casa moderna"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Arte-3D/tree/main/Arquitectura/Casa-Moderna">Casa moderna</a></b><br>Interiores, terraza, distribución y time-lapse.</td>
+</tr>
+</table>
 
-### 🌀 [Simulación CFD](https://github.com/ortizsirandacristopher-source/Simulacion-CFD)
-Dinámica de fluidos y transferencia de calor. En preparación.
+[Ver todo Arte 3D →](https://github.com/ortizsirandacristopher-source/Arte-3D)
 
----
+## Realidad virtual
 
-## 🛠️ Herramientas
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/NexusLab-Presentacion"><img src="imagenes/nexuslab.jpg" width="400" alt="NexusLab"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/NexusLab-Presentacion">NexusLab</a></b><br>Laboratorio virtual para bachillerato. Proyecto en equipo.</td>
+<td width="33%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion"><img src="imagenes/nexoxr.jpg" width="400" alt="NexoXR"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion">NexoXR</a></b><br>Mi SDK de Unity para usar las manos sin controles.</td>
+<td width="33%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/solsticio-vr"><img src="imagenes/solsticio.jpg" width="400" alt="Solsticio VR"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/solsticio-vr">Solsticio VR</a></b><br>Relajación e historia en un valle al atardecer. Demo disponible.</td>
+</tr>
+</table>
 
-- **3D y render:** Blender (Cycles), SketchUp, D5 Render
-- **Realidad virtual y juegos:** Unity, C#
-- **Programación:** Python, C#
-- **Simulación:** CFD, análisis térmico y de fluidos
-- **Entorno:** Linux, Git
+[Ver toda la realidad virtual →](https://github.com/ortizsirandacristopher-source/Videojuegos-VR)
 
-## 📫 Contacto
+## Ingeniería
 
-[ortizsirandacristophercontacto@gmail.com](mailto:ortizsirandacristophercontacto@gmail.com)
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Plaza-del-Sol"><img src="imagenes/plaza.jpg" width="400" alt="Plaza del Sol"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Plaza-del-Sol">Plaza del Sol</a></b><br>Maqueta de un centro comercial con iluminación solar.</td>
+<td width="33%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Puente-FAE"><img src="imagenes/puente.jpg" width="400" alt="Puente vehicular"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Puente-FAE">Puente vehicular</a></b><br>Armadura Warren a 60°, con vistas acotadas y renders.</td>
+<td width="33%" valign="top"><a href="https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Calentador-Solar"><img src="imagenes/calentador.jpg" width="400" alt="Calentador solar"></a><br><b><a href="https://github.com/ortizsirandacristopher-source/Ingenieria/tree/main/Calentador-Solar">Calentador solar</a></b><br>Prototipo a escala 1:2 que trabaja sin bomba.</td>
+</tr>
+</table>
+
+[Ver toda la ingeniería →](https://github.com/ortizsirandacristopher-source/Ingenieria)
+
+## Herramientas
+
+| Área | Programas |
+|---|---|
+| **3D y render** | Blender (Cycles), SketchUp, D5 Render |
+| **Realidad virtual** | Unity, C# |
+| **Programación** | Python, C# |
+| **Entorno** | Linux, Git |
+
+## Contacto
+
+📫 [ortizsirandacristophercontacto@gmail.com](mailto:ortizsirandacristophercontacto@gmail.com)
