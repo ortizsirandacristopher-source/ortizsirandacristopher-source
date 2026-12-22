@@ -14,6 +14,8 @@ Producto, personajes, animación y arquitectura en Blender, SketchUp y D5 Render
 
 ### 🎮 [Videojuegos y VR](https://github.com/ortizsirandacristopher-source/Videojuegos-VR)
 Experiencias interactivas con Unity y C#.
+- 🧪 [NexusLab](https://github.com/ortizsirandacristopher-source/NexusLab-Presentacion), laboratorio de realidad virtual para bachillerato, hecho en equipo
+- 🖐️ [NexoXR](https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion), mi SDK de Unity para usar las manos en realidad virtual
 - 🌅 [Solsticio VR](https://github.com/ortizsirandacristopher-source/solsticio-vr), relajación e historia en realidad virtual para celular
 
 ### 📐 [Ingeniería](https://github.com/ortizsirandacristopher-source/Ingenieria)
